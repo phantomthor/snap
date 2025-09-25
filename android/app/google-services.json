@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "730043333645",
+    "project_id": "lobhari-3e00b",
+    "storage_bucket": "lobhari-3e00b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:730043333645:android:7ee14a0dba432d11452944",
+        "android_client_info": {
+          "package_name": "com.lobhari.lensduel.lensduel"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "730043333645-4bkd8b3nkorjelqhsrsi87sh8rgd68gh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbCr6eSwtlXrFCKB5gKFvQrfDJEQK8CNc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "730043333645-4bkd8b3nkorjelqhsrsi87sh8rgd68gh.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
